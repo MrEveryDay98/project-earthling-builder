@@ -39,6 +39,12 @@ The page is made by `web/build.py` in
 [project-earthling](https://github.com/MrEveryDay98/project-earthling), which has the
 converter, the game's engine and notes on how they work.
 
+## Licence
+
+Project Earthling's own code in the page is under the [MIT licence](LICENSE). It doesn't cover
+the game, or ROMs built from it: those belong to their owners. The other parts of the page,
+listed below, have their own licences.
+
 ## Credits
 
 The page includes [Pyodide](https://github.com/pyodide/pyodide) 0.29.5, a version of Python for
