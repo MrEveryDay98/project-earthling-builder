@@ -11,7 +11,7 @@ Game Boy Color ROM.
 - **No ROMs here.** This repository and the page contain no ROMs and nothing taken from the
   game. Please don't ask for any; none can be provided. Please don't share the ROM you build.
 
-To use it, open the page, drop in your game, choose how the screen flashes, and press Build
+To use it, open [the page](https://mreveryday98.github.io/project-earthling-builder/), drop in your game, choose how the screen flashes, and press Build
 ROM. You can also download `index.html` and open it on your computer without the internet.
 
 **Photosensitive epilepsy:** the original flashes the whole screen fast in some battles and
@@ -32,6 +32,12 @@ This is a fan project. It is not connected with, or endorsed by, Nintendo.
 | B | Answer no; hold to walk faster, or to print messages faster |
 | Start | Open the command menu; finish a name; skip the intro |
 | Select | Open the town map |
+
+## Source
+
+The page is made by `web/build.py` in
+[project-earthling](https://github.com/MrEveryDay98/project-earthling), which has the
+converter, the game's engine and notes on how they work.
 
 ## Credits
 
